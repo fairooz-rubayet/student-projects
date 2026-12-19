@@ -2,7 +2,7 @@
 
 An in-memory URL shortener in Java: base-62 codes, optional TTL expiry
 (clock-injectable for deterministic tests), click counting, and a tiny
-HTTP front-end built on the JDK's built-in server — no dependencies, JDK 17+.
+HTTP front-end built on the JDK's built-in server, no dependencies, JDK 17+.
 
 ## Build, test, run
 
@@ -21,9 +21,9 @@ curl -i localhost:8080/1
 
 Optional expiry: send header `X-TTL-Seconds: 300` with the POST.
 
-Notes: state is in-memory (codes reset on restart) — this is a core/demo
+Notes: state is in-memory (codes reset on restart), this is a core/demo
 implementation, not a production service.
 
 ## License
 
-MIT — see LICENSE.
+MIT, see LICENSE.
