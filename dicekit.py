@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""dicekit — dice notation roller (e.g. 2d6+3, 1d20, 4d6-2).
+"""dicekit, dice notation roller (e.g. 2d6+3, 1d20, 4d6-2).
 
 Usage:
     python dicekit.py 2d6+3
