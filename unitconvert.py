@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""unitconvert — convert between common units (length, mass, data, temperature).
+"""unitconvert, convert between common units (length, mass, data, temperature).
 
 Usage:
     python unitconvert.py 100 C F
