@@ -2,7 +2,7 @@
 
 Text statistics in Java: word frequencies (count-desc, then alphabetical),
 unique/total words, average word length, and Flesch reading ease.
-No dependencies — JDK 17+.
+No dependencies, JDK 17+.
 
 ## Build, test, run
 
@@ -24,9 +24,9 @@ ran 1
 sat 1
 ```
 
-(Syllables use a documented vowel-group heuristic — good enough for
+(Syllables use a documented vowel-group heuristic, good enough for
 relative comparisons, not a linguistic oracle.)
 
 ## License
 
-MIT — see LICENSE.
+MIT, see LICENSE.
