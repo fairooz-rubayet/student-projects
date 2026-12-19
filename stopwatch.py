@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""stopwatch — a lap timer engine with an injectable clock.
+"""stopwatch, a lap timer engine with an injectable clock.
 
 The clock is a zero-arg callable returning seconds (time.monotonic by
-default), so tests drive it with a fake clock — no sleeping, no flakiness.
+default), so tests drive it with a fake clock, no sleeping, no flakiness.
 
 Usage:
     python stopwatch.py run     # Enter = lap, Ctrl+C = stop and print splits
@@ -74,7 +74,7 @@ def main(argv=None):
         return 2
     sw = Stopwatch()
     sw.start()
-    print("running — press Enter for a lap, Ctrl+C to stop")
+    print("running, press Enter for a lap, Ctrl+C to stop")
     try:
         while True:
             input()
