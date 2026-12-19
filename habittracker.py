@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""habittracker — daily habit check-ins with streak calculation.
+"""habittracker, daily habit check-ins with streak calculation.
 
 Storage is a small JSON file. Streak rule: the current streak counts
 consecutive days ending today (or yesterday if today is not checked yet,
