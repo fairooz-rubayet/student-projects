@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""timediff — datetime/duration arithmetic from the command line.
+"""timediff, datetime/duration arithmetic from the command line.
 
-Durations use compact units: 1w (week), 1d, 1h, 1m, 1s — combinable, e.g. 1h30m.
+Durations use compact units: 1w (week), 1d, 1h, 1m, 1s, combinable, e.g. 1h30m.
 
 Usage:
     python timediff.py add 2026-01-01T09:00:00 1h30m
@@ -35,7 +35,7 @@ def parse_dt(text):
 
 
 def business_days_between(start, end):
-    """Business days (Mon-Fri) in (start, end] — i.e. how many working
+    """Business days (Mon-Fri) in (start, end], i.e. how many working
     days you pass when moving from start to end."""
     a, b = date.fromisoformat(str(start)[:10]), date.fromisoformat(str(end)[:10])
     if b < a:
