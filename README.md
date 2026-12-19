@@ -23,4 +23,4 @@ python -m unittest discover -s tests -v
 
 ## License
 
-MIT — see LICENSE.
+MIT, see LICENSE.

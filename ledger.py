@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""hashchain-ledger — a tamper-evident append-only ledger (hash chain).
+"""hashchain-ledger, a tamper-evident append-only ledger (hash chain).
 
 Each entry is SHA-256 chained to the previous entry's hash, so editing any
 historical entry breaks verification at that point. JSON Lines storage.
